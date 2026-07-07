@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/subrail-logo-160.png" width="96" height="96" alt="SubRail logo" />
+  <img src="./subrail-logo-badge-160.png" width="96" height="96" alt="SubRail logo" />
 </p>
 
 <h1 align="center">SubRail</h1>
